@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-18",
+  "R_execution": "Author-reported local macOS runner, syntax/metadata and real export checks passed after the path correction.",
+  "R_files_delimiter_checked": 11,
+  "analytical_scripts_byte_identical_to_cleaned_edition": [
+    "01_primary.R",
+    "02_supplementary.R",
+    "03_inequality_validation.R",
+    "04_sensitivity.R",
+    "05_publication_exports.R",
+    "06_map.R"
+  ],
+  "manuscript_output_entries": 36,
+  "notes_and_legends": 36,
+  "default_expected_collected_items": 35,
+  "map_omission_explicitly_recorded": true,
+  "archived_reference_file_dependencies_removed": true,
+  "input_data_included": false,
+  "saved_results_included": false,
+  "workflow_yaml_parses": true,
+  "citation_yaml_parses": true,
+  "runtime_checks_required": [],
+  "metadata_pending": [
+    "software author credit confirmation",
+    "code licence",
+    "versioned archive DOI"
+  ],
+  "path_handling_fix": "Decode Rscript ~+~ space markers when the original --file path does not exist; retain the space-containing synthetic fixture.",
+  "runtime_feedback": "Corrected runner tests and export checks passed; 0/3 prepared input files is expected in the code-only folder.",
+  "runtime_checks_passed": [
+    "tests/test_runner.R",
+    "run_analysis.R --mode=check",
+    "run_analysis.R --mode=exports --input-run=fullcheck2 --run-name=release_exports"
+  ],
+  "export_feedback": {
+    "formatted_tables": 18,
+    "formatted_figures": 4,
+    "completion_message": "Completed exports",
+    "new_models_or_bootstraps_run": false
+  },
+  "repository_url": "https://github.com/JenHarrisResearch/cvd-prevention-inequalities",
+  "repository_visibility": "not independently verified"
+}

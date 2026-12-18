@@ -1,0 +1,13 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+outputs/
+renv/library/
+renv/staging/
+.DS_Store
+data/*
+!data/README.md
+reference/
+provenance/
+*.zip

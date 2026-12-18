@@ -1,0 +1,15 @@
+package,purpose,historical_version,requirement
+dplyr,primary and supplementary,1.2.1,version used in the successful full reproduction
+tidyr,primary and supplementary,1.3.2,version used in the successful full reproduction
+purrr,primary and supplementary,1.2.2,version used in the successful full reproduction
+readxl,Excel import,1.5.0,version used in the successful full reproduction
+readr,CSV input and output,2.2.0,version used in the successful full reproduction
+ggplot2,primary figures and map,4.0.3,version used in the successful full reproduction
+patchwork,figure panels,1.3.2,version used in the successful full reproduction
+gt,original table exports,1.3.0,version used in the successful full reproduction
+broom,model summaries,1.0.13,version used in the successful full reproduction
+PHEindicatormethods,inequality estimates; version 2.1.1,2.1.1,exactly 2.1.1
+scales,plot labels,1.4.0,version used in the successful full reproduction
+sf,map; requires compatible GDAL/GEOS/PROJ libraries,1.1-1,version used in the successful full reproduction
+httr,map; network disabled by default,1.4.8,version used in the successful full reproduction
+jsonlite,map metadata,2.0.0,version used in the successful full reproduction

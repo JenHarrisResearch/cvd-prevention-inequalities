@@ -35,9 +35,7 @@ Official guide: https://docs.github.com/en/repositories/working-with-files/manag
 
 ## 3. Finalise attribution and licence
 
-`CITATION.cff` currently credits the Surrey and Sussex CVD inequalities team as a group. Confirm whether the software citation should name individual contributors before release. Add the GitHub URL when it exists. Do not add a DOI or article publication details before they have been assigned.
-
-MIT is a suggested code licence if the intended permission is for others to use, modify and redistribute the code while retaining its copyright and licence notice. The applicable code copyright holder still needs to be confirmed. Add the selected licence using GitHub's licence template before making the code available for reuse. The code licence does not license third-party source datasets. No licence is selected automatically in this candidate.
+`CITATION.cff` credits Jenny Harris and Christian Heiss on behalf of the Surrey and Sussex CVD inequalities team. The repository contains an MIT `LICENSE` file and records `license: MIT` in the citation metadata. Source datasets retain their own terms. Add the versioned archive DOI after it is assigned.
 
 Official guides:
 

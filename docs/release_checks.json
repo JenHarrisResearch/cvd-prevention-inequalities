@@ -21,8 +21,6 @@
   "citation_yaml_parses": true,
   "runtime_checks_required": [],
   "metadata_pending": [
-    "software author credit confirmation",
-    "code licence",
     "versioned archive DOI"
   ],
   "path_handling_fix": "Decode Rscript ~+~ space markers when the original --file path does not exist; retain the space-containing synthetic fixture.",
@@ -39,5 +37,7 @@
     "new_models_or_bootstraps_run": false
   },
   "repository_url": "https://github.com/JenHarrisResearch/cvd-prevention-inequalities",
-  "repository_visibility": "not independently verified"
+  "repository_visibility": "private",
+  "code_licence": "MIT",
+  "software_author_credit": "Jenny Harris and Christian Heiss on behalf of the Surrey and Sussex CVD inequalities team"
 }

@@ -75,7 +75,7 @@ The count checks, exclusions, geographic labels and thresholds are specific to t
 
 ## Release status
 
-This is a release candidate for https://github.com/JenHarrisResearch/cvd-prevention-inequalities. The earlier full study run was reproduced and compared with the manuscript. The analytical scripts are unchanged from the cleaned edition; this edition changes orchestration, preflight and output collection. The author subsequently ran the corrected runner tests, the syntax/metadata check and an export check from the completed fullcheck2 results successfully on macOS. The export check created 18 formatted tables and four figures. These checks reused existing analysis results and did not repeat models or bootstraps. Checks are recorded in `docs/release_checks.json`.
+This version accompanies the manuscript prepared for submission. The manuscript has not yet been peer reviewed. Any changes to the analyses during peer review will be recorded in a new release.
 
 See `docs/GITHUB_ZENODO.md` for the publication steps. The code citation credits Jenny Harris and Christian Heiss on behalf of the Surrey and Sussex CVD inequalities team. Data and generated local outputs are excluded from Git by `.gitignore`.
 

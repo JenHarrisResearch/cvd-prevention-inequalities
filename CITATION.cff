@@ -4,7 +4,7 @@ type: software
 title: "Cardiovascular prevention inequalities in Surrey and Sussex: analysis code"
 authors:
   - name: "Jenny Harris and Christian Heiss on behalf of the Surrey and Sussex CVD inequalities team"
-version: "1.0.0-rc1"
+version: "1.0.0"
 abstract: "Practice-level analyses of deprivation, cardiovascular burden, prevention performance and prioritisation in Surrey Heartlands and Sussex. Source data are not redistributed with the code."
 keywords:
   - cardiovascular prevention
@@ -13,3 +13,4 @@ keywords:
   - ecological study
 repository-code: "https://github.com/JenHarrisResearch/cvd-prevention-inequalities"
 license: MIT
+date-released: 2026-12-18
